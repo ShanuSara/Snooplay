@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-04T23:03:04 IST" name="Suite" finished-at="2026-01-04T23:04:39 IST" duration-ms="95095">
+    <groups>
+    </groups>
+    <test started-at="2026-01-04T23:03:04 IST" name="Test" finished-at="2026-01-04T23:04:39 IST" duration-ms="95095">
+      <class name="testpkg.MultipleUserLoginTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.MultipleUserLoginTest@3c9754d8]" started-at="2026-01-04T23:03:30 IST" name="mthd" finished-at="2026-01-04T23:03:30 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.MultipleUserLoginTest.verifyLogin() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="verifyLogin()[pri:0, instance:testpkg.MultipleUserLoginTest@3c9754d8]" started-at="2026-01-04T23:03:30 IST" name="verifyLogin" finished-at="2026-01-04T23:03:48 IST" duration-ms="18531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+      </class> <!-- testpkg.MultipleUserLoginTest -->
+      <class name="testpkg.LoginTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.LoginTest@3bf7ca37]" started-at="2026-01-04T23:03:48 IST" name="mthd" finished-at="2026-01-04T23:03:48 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.LoginTest.loginTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="loginTest()[pri:0, instance:testpkg.LoginTest@3bf7ca37]" started-at="2026-01-04T23:03:48 IST" name="loginTest" finished-at="2026-01-04T23:03:55 IST" duration-ms="6938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- testpkg.LoginTest -->
+      <class name="testpkg.WishlistTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.WishlistTest@4d1c00d0]" started-at="2026-01-04T23:04:04 IST" name="mthd" finished-at="2026-01-04T23:04:04 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.WishlistTest.WishlistTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="WishlistTest()[pri:0, instance:testpkg.WishlistTest@4d1c00d0]" started-at="2026-01-04T23:04:04 IST" name="WishlistTest" finished-at="2026-01-04T23:04:20 IST" duration-ms="15630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WishlistTest -->
+      </class> <!-- testpkg.WishlistTest -->
+      <class name="testpkg.RegisterTest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:testpkg.RegisterTest@1a677343]" started-at="2026-01-04T23:03:04 IST" name="SetUp" finished-at="2026-01-04T23:03:15 IST" duration-ms="11230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.RegisterTest@1a677343]" started-at="2026-01-04T23:03:16 IST" name="mthd" finished-at="2026-01-04T23:03:16 IST" duration-ms="100" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.RegisterTest.RegisterTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="RegisterTest()[pri:0, instance:testpkg.RegisterTest@1a677343]" started-at="2026-01-04T23:03:16 IST" name="RegisterTest" finished-at="2026-01-04T23:03:30 IST" duration-ms="13984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterTest -->
+        <test-method is-config="true" signature="TearDown()[pri:0, instance:testpkg.RegisterTest@1a677343]" started-at="2026-01-04T23:04:39 IST" name="TearDown" finished-at="2026-01-04T23:04:39 IST" duration-ms="654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TearDown -->
+      </class> <!-- testpkg.RegisterTest -->
+      <class name="testpkg.SearchTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.SearchTest@79079097]" started-at="2026-01-04T23:03:55 IST" name="mthd" finished-at="2026-01-04T23:03:55 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.SearchTest.searchTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="searchTest()[pri:0, instance:testpkg.SearchTest@79079097]" started-at="2026-01-04T23:03:55 IST" name="searchTest" finished-at="2026-01-04T23:04:04 IST" duration-ms="9140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchTest -->
+      </class> <!-- testpkg.SearchTest -->
+      <class name="testpkg.LogoutTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.LogoutTest@4e08711f]" started-at="2026-01-04T23:04:28 IST" name="mthd" finished-at="2026-01-04T23:04:28 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.LogoutTest.LogoutTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="LogoutTest()[pri:0, instance:testpkg.LogoutTest@4e08711f]" started-at="2026-01-04T23:04:28 IST" name="LogoutTest" finished-at="2026-01-04T23:04:39 IST" duration-ms="10969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LogoutTest -->
+      </class> <!-- testpkg.LogoutTest -->
+      <class name="testpkg.CartTest">
+        <test-method is-config="true" signature="mthd(java.lang.reflect.Method)[pri:0, instance:testpkg.CartTest@4b2bac3f]" started-at="2026-01-04T23:04:20 IST" name="mthd" finished-at="2026-01-04T23:04:20 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpkg.CartTest.CartTest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="CartTest()[pri:0, instance:testpkg.CartTest@4b2bac3f]" started-at="2026-01-04T23:04:20 IST" name="CartTest" finished-at="2026-01-04T23:04:28 IST" duration-ms="7665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CartTest -->
+      </class> <!-- testpkg.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
